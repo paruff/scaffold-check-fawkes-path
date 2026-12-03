@@ -37,6 +37,8 @@ RUN chown -R appuser:appuser /app
 
 USER appuser
 
+LABEL org.opencontainers.image.source="https://github.com/paruff/scaffold-check-fawkes-path"
+
 EXPOSE 8000
 
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
